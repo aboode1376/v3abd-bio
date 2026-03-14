@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="صفحة تعريفية فاخرة تجمع روابط V3ABD_1 على منصات التواصل الاجتماعي">
+  <meta name="keywords" content="V3ABD_1, ستريمر, صانع محتوى, سناب شات, انستغرام, كيك, يوتيوب, تيك توك, bio, glassmorphism">
+  <meta name="author" content="V3ABD_1">
+  <title>V3ABD_1 | Bio Page</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;400&family=Poppins:wght@600;400&display=swap" rel="stylesheet">
+  <!-- Font Awesome v6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* خلفية الموقع */
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #bdbdbd 0%, #e0e0e0 100%);
+      position: relative;
+      overflow-x: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    /* طبقة Overlay سوداء */
+    body::before {
+      display: none;
+    }
+    /* مركز الصفحة */
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 420px;
+      height: 90vh;
+      padding: 0 16px;
+      border-radius: 32px;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.25);
+      box-shadow: 0 8px 32px 0 rgba(31,38,135,0.15);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      overflow: hidden;
+      margin: 0;
+    }
+    /* خلفية الصورة داخل الكارد */
+    .container::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("WhatsApp Image 2026-03-14 at 1.54.24 AM.jpeg") no-repeat center center;
+      background-size: cover;
+      background-position: center center;
+      z-index: 0;
+      filter: blur(0px);
+      border-radius: 32px;
+    }
+    /* طبقة overlay سوداء فوق الصورة داخل الكارد */
+    .container::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      z-index: 1;
+      pointer-events: none;
+      border-radius: 32px;
+    }
+    /* صورة البروفايل */
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      font-family: 'Poppins', 'Cairo', sans-serif;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      animation: fadeInUp 0.7s 0.1s both;
+      position: relative;
+      z-index: 2;
+    }
+    /* اسم المستخدم */
+    .username {
+      font-size: 28px;
+      font-weight: 600;
+      color: #FFD700;
+      text-shadow: 0 2px 8px rgba(212,175,55,0.15);
+      margin-bottom: 4px;
+      animation: fadeInUp 0.7s 0.2s both;
+      position: relative;
+      z-index: 2;
+      margin-top: -100px;
+
+    }
+    /* الوصف */
+    .desc {
+      font-size: 16px;
+      color: #F5F5F5;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      animation: fadeInUp 0.7s 0.3s both;
+      position: relative;
+      z-index: 2;
+      margin-top: 270px;
+    }
+    .desc .fa-gamepad {
+      font-size: 18px;
+      color: #FFD700;
+      filter: drop-shadow(0 1px 2px #B8860B);
+    }
+    /* الأزرار */
+    .links {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 8px;
+      animation: fadeInUp 0.7s 0.4s both;
+      position: relative;
+      z-index: 2;
+     }
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 55px;
+      width: 90%;
+      margin: 0 auto;
+      border-radius: 30px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s, transform 0.2s, box-shadow 0.3s;
+      box-shadow: 0 2px 8px rgba(31,38,135,0.08);
+      position: relative;
+      overflow: hidden;
+      padding-right: 24px;
+      padding-left: 24px;
+    }
+    .link-btn .fa {
+      font-size: 28px;
+      margin-right: 0;
+      margin-left: 16px;
+      color: #fff;
+      transition: color 0.3s;
+    }
+    .link-btn .arrow {
+      font-size: 18px;
+      margin-left: 0;
+      margin-right: 16px;
+      color: #fff;
+      transition: color 0.3s, transform 0.2s;
+    }
+    .link-btn:hover {
+      background: rgba(212,175,55,0.3);
+      color: #B8860B;
+      transform: translateX(-6px);
+      box-shadow: 0 4px 16px rgba(212,175,55,0.15);
+    }
+    .link-btn:hover .fa {
+      color: #FFD700;
+    }
+    .link-btn:hover .arrow {
+      color: #FFD700;
+      transform: translateX(4px);
+    }
+    .link-btn:active {
+      transform: scale(0.98);
+    }
+    /* التذييل */
+    footer {
+      width: 100%;
+      text-align: center;
+      font-size: 13px;
+      color: #fff;
+      opacity: 0.7;
+      margin-top: 24px;
+      animation: fadeInUp 0.7s 0.5s both;
+      position: relative;
+      z-index: 2;
+    }
+    /* التأثيرات الحركية */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(24px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container {
+        max-width: 98vw;
+        padding: 24px 8px;
+      }
+      .profile-img {
+        width: 100px;
+        height: 100px;
+        font-size: 48px;
+      }
+      .username {
+        font-size: 22px;
+      }
+      .desc {
+        font-size: 14px;
+      }
+      .link-btn {
+        font-size: 16px;
+        height: 48px;
+      }
+      footer {
+        font-size: 11px;
+      }
+    }
+    /* Spacing */
+    .container {
+      gap: 20px;
+    }
+    .links {
+      gap: 12px;
+    }
+    .link-btn {
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- صورة البروفايل -->
+    <div class="profile-img">
+      
+    </div>
+    <!-- اسم المستخدم -->
+    <div class="username">V3ABD_1</div>
+    <!-- الوصف -->
+    <div class="desc">
+      <i class="fa-solid fa-gamepad"></i>
+      🎮 ستريمر & صانع محتوى 
+    </div>
+    <!-- روابط التواصل -->
+    <div class="links">
+      <a class="link-btn" href="https://snapchat.com/t/YEj7wsRe" target="_blank" rel="noopener">
+        <i class="fa-brands fa-snapchat"></i>
+        <span>Snapchat</span>
+        <span class="arrow"><i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+      <a class="link-btn" href="https://www.instagram.com/v3abd_1" target="_blank" rel="noopener">
+        <i class="fa-brands fa-instagram"></i>
+        <span>Instagram</span>
+        <span class="arrow"><i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+      <a class="link-btn" href="https://kick.com/v3abd" target="_blank" rel="noopener">
+        <i class="fa-solid fa-gamepad"></i>
+        <span>Kick</span>
+        <span class="arrow"><i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+      <a class="link-btn" href="https://youtube.com/@v3abd_1" target="_blank" rel="noopener">
+        <i class="fa-brands fa-youtube"></i>
+        <span>YouTube</span>
+        <span class="arrow"><i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+      <a class="link-btn" href="https://www.tiktok.com/@v3abd_1" target="_blank" rel="noopener">
+        <i class="fa-brands fa-tiktok"></i>
+        <span>TikTok</span>
+        <span class="arrow"><i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+    </div>
+    <!-- التذييل -->
+    <footer>
+    </footer>
+  </div>
+</body>
+</html>
